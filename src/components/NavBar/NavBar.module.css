@@ -1,0 +1,137 @@
+/* Top Information Bar */
+.topBar {
+  background-color: #87CEEB;
+  color: #fff;
+  padding: 0.5rem 0;
+  width: 100%;
+}
+
+.topBarText {
+  margin: 0;
+  text-align: center;
+  font-size: 0.875rem;
+  padding: 0 2rem;
+}
+
+/* Main Navigation Bar */
+.navbar {
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navContainer {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2rem;
+}
+
+.navLogo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+}
+
+.logoIcon {
+  background-color: #007BFF;
+  border-radius: 6px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.checkmark {
+  height: 24px;
+  width: 24px;
+  filter: brightness(0) invert(1);
+}
+
+.logoText {
+  font-size: 1.5rem;
+  font-weight: 600;
+  font-family: sans-serif;
+}
+
+.logoPart1 {
+  color: #1A1A1A;
+}
+
+.logoPart2 {
+  color: #2BAE66;
+}
+
+.navMenu {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.navLink {
+  text-decoration: none;
+  color: #4A4A4A;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.navLink:hover {
+  color: #2BAE66;
+}
+
+.myBookingsButton {
+  background-color: #007BFF;
+  color: #fff;
+  padding: 0.5rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.myBookingsButton:hover {
+  background-color: #0056CC;
+  color: #fff;
+}
+
+@media (max-width: 1200px) {
+  .navMenu {
+    gap: 1rem;
+  }
+
+  .navLink {
+    font-size: 0.875rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .navContainer {
+    padding: 0 1rem;
+  }
+
+  .navMenu {
+    gap: 0.5rem;
+  }
+
+  .navLink {
+    font-size: 0.8rem;
+  }
+
+  .myBookingsButton {
+    padding: 0.4rem 1rem;
+    font-size: 0.85rem;
+  }
+
+  .topBarText {
+    font-size: 0.75rem;
+    padding: 0 1rem;
+  }
+}
