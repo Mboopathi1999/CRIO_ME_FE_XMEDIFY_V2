@@ -16,12 +16,12 @@ const DownloadApp = () => {
               <button className="send-sms-btn">Send SMS</button>
             </div>
             <div className="download-buttons">
-              <img src="/src/assets/playstore.jpg" alt="Google Play Store" />
-              <img src="/src/assets/apple-logo.jpg" alt="Apple App Store" />
+              <img src="/assets/playstore.jpg" alt="Google Play Store" />
+              <img src="/assets/apple-logo.jpg" alt="Apple App Store" />
             </div>
           </div>
           <div className="download-image">
-            <img src="/src/assets/mobile.jpg" alt="Mobile App" />
+            <img src="/assets/mobile.jpg" alt="Mobile App" />
           </div>
         </div>
       </div>

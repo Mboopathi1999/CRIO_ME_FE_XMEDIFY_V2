@@ -4,7 +4,7 @@ const HospitalCard = ({ hospital, onBookAppointment }) => {
   return (
     <div className="hospital-card">
       <div className="hospital-icon">
-        <img src="/src/assets/hospitalicon.jpg" alt="Hospital" className="hospital-building-icon" />
+        <img src="/assets/hospitalicon.jpg" alt="Hospital" className="hospital-building-icon" />
         <div className="verified-check">✓</div>
       </div>
 
@@ -20,7 +20,7 @@ const HospitalCard = ({ hospital, onBookAppointment }) => {
         <div className="availability">
           <span className="available-today">Available Today</span>
           <div className="rating">
-            <img src="/src/assets/thumbsup.jpg" alt="Thumbs up" className="thumbs-up-icon" />
+            <img src="/assets/thumbsup.jpg" alt="Thumbs up" className="thumbs-up-icon" />
             <span className="rating-number">5</span>
           </div>
         </div>
