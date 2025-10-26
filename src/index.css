@@ -447,6 +447,27 @@ body {
   color: #007bff;
 }
 
+.social-icons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.social-icons a {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.social-icons a:hover {
+  transform: scale(1.1);
+}
+
+.social-icons img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
 .footer-bottom {
   text-align: center;
   padding-top: 2rem;

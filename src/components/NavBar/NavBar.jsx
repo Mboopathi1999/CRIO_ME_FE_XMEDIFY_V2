@@ -1,7 +1,6 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 import styles from './NavBar.module.css'
-import checkmarkIcon from '../../assets/tick.jpg'
 
 const NavBar = () => {
   return (
@@ -18,7 +17,7 @@ const NavBar = () => {
         <div className={styles.navContainer}>
           <Link to="/" className={styles.navLogo}>
             <div className={styles.logoIcon}>
-              <img src={checkmarkIcon} alt="Checkmark" className={styles.checkmark} />
+              <img src="/assets/logo.png" alt="Medify Logo" className={styles.logoImage} />
             </div>
             <span className={styles.logoText}>
               <span className={styles.logoPart1}>Medi</span>

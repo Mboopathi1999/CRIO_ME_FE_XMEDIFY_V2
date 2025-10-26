@@ -1,4 +1,4 @@
-import React from 'react';
+import React from 'react'
 
 const Footer = () => {
   return (
@@ -8,6 +8,12 @@ const Footer = () => {
           <div className="footer-section">
             <h3>Medify</h3>
             <p>Your trusted partner in healthcare</p>
+            <div className="social-icons">
+              <a href="#"><img src="/assets/fb.jpg" alt="Facebook" /></a>
+              <a href="#"><img src="/assets/twitter.jpg" alt="Twitter" /></a>
+              <a href="#"><img src="/assets/yt.jpg" alt="YouTube" /></a>
+              <a href="#"><img src="/assets/pinterest.jpg" alt="Pinterest" /></a>
+            </div>
           </div>
           <div className="footer-section">
             <h4>Quick Links</h4>
@@ -29,7 +35,7 @@ const Footer = () => {
         </div>
       </div>
     </footer>
-  );
-};
+  )
+}
 
-export default Footer;
+export default Footer

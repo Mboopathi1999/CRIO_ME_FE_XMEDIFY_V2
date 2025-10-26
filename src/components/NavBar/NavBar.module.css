@@ -49,10 +49,10 @@
   justify-content: center;
 }
 
-.checkmark {
-  height: 24px;
-  width: 24px;
-  filter: brightness(0) invert(1);
+.logoImage {
+  height: 40px;
+  width: 40px;
+  object-fit: contain;
 }
 
 .logoText {

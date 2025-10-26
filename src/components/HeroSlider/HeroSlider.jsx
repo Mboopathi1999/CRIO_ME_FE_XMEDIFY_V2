@@ -26,7 +26,7 @@ const HeroSlider = () => {
                 <button className="find-centers-btn">Find Centers</button>
               </div>
               <div className="hero-image">
-                <img src="/assets/doc.png" alt="Medical Professionals" />
+                <img src="/assets/hero.jpg" alt="Medical Professionals" />
               </div>
             </div>
           </div>
@@ -40,7 +40,7 @@ const HeroSlider = () => {
                 <button className="find-centers-btn">Find Centers</button>
               </div>
               <div className="hero-image">
-                <img src="/assets/doc.png" alt="Medical Care" />
+                <img src="/assets/hero_image.jpg" alt="Medical Care" />
               </div>
             </div>
           </div>

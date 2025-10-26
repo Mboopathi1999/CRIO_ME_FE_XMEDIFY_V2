@@ -9,17 +9,17 @@ const HeroServices = () => {
       description: 'Find qualified doctors in your area'
     },
     {
-      icon: '/src/assets/Hospital.jpg',
+      icon: '/assets/Hospital.jpg',
       title: 'Hospitals',
       description: 'Locate the best hospitals near you'
     },
     {
-      icon: '/src/assets/Drugstore.jpg',
+      icon: '/assets/Drugstore.jpg',
       title: 'Medical Store',
       description: 'Find pharmacies for your medication needs'
     },
     {
-      icon: '/src/assets/Ambulance.jpg',
+      icon: '/assets/Ambulance.jpg',
       title: 'Ambulance',
       description: 'Get emergency medical assistance'
     }
